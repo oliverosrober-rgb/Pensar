@@ -1,0 +1,2 @@
+# Pensar
+Revista estudiantil
